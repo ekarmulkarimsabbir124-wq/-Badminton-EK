@@ -1,0 +1,6 @@
+{
+  "name": "Foggy Smash 3D – Bangladesh Winter Badminton",
+  "description": "A 3D browser badminton game set on a foggy winter night in Dhaka, Bangladesh, built in a single self-contained HTML file with Three.js and procedural WebAudio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
